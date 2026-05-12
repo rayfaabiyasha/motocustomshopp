@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MotoCustomShop</string>
+    <string name="order_now">Pesan Sekarang</string>
+    <string name="hint_email">Email Pembeli</string>
+
+    <string-array name="motor_list">
+        <item>-- Pilih Motor --</item>
+        <item>Custom Cafe Racer</item>
+        <item>Custom Bobber</item>
+        <item>Custom Chopper</item>
+        <item>Custom Scambler</item>
+        <item>Custom Moped</item>
+    </string-array>
+</resources>

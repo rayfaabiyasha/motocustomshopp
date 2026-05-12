@@ -1,0 +1,82 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#121212"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:src="@drawable/logo_moto"
+        android:scaleType="centerCrop" />
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Lengkap Pembeli"
+        android:minHeight="48dp"
+        android:textColorHint="#888888"
+        android:textColor="#FFFFFF" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilih Model Motor:"
+        android:textColor="#D4AF37"
+        android:layout_marginTop="10dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerMotor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:textColor="#FFFFFF"
+        android:entries="@array/motor_list" />
+
+    <RadioGroup
+        android:id="@+id/rgPembayaran"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <RadioButton
+            android:id="@+id/rbCredit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kredit"
+            android:textColor="#FFFFFF" />
+    </RadioGroup>
+
+    <CheckBox
+        android:id="@+id/cbAsuransi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Asuransi All Risk (Tambahan)"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnPesanSekarang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pesan Sekarag"
+        android:backgroundTint="#D4AF37"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btnExplore"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="EXPLORE EXCLUSIVE COLLECTION"
+        android:backgroundTint="#D4AF37"
+        android:textColor="#D4AF37"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"
+        android:background="@android:color/transparent"/>
+
+</LinearLayout>
+</ScrollView>
